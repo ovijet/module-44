@@ -1,0 +1,39 @@
+import { Card, Link } from "@heroui/react";
+// import { CircleDollar } from "@gravity-ui/icons";
+
+import React from "react";
+
+const TaskCard = ({ task }) => {
+  let { title } = task;
+  return (
+    <div>
+      <Card className=" border-2 border-primary rounded-2xl p-4">
+        {/* <CircleDollar
+        aria-label="Dollar sign icon"
+        className="text-primary size-6"
+        role="img"
+      /> */}
+        <Card.Header>
+          <Card.Title>{title}</Card.Title>
+          <Card.Description>
+            Visit the Acme Creator Hub to sign up today and start earning
+            credits from your fans and followers.
+          </Card.Description>
+        </Card.Header>
+        <Card.Footer>
+          <Link
+            aria-label="Go to Acme Creator Hub (opens in new tab)"
+            href="https://heroui.com"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Creator Hub
+            <Link.Icon aria-hidden="true" />
+          </Link>
+        </Card.Footer>
+      </Card>
+    </div>
+  );
+};
+
+export default TaskCard;
